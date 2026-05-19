@@ -1,0 +1,8 @@
+:root{
+    --pry-white: rgb(255, 255, 255);
+    
+}
+
+body{
+    background-color: var(--pry-white);
+}
